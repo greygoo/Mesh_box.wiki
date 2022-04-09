@@ -1,7 +1,10 @@
 # Meshed Banana
 
 ## What is it?
-Meshed Banana is LoRa Router for the Reticulum Mesh protocol. It consists of a ESP32 LoRa device connected to a banana pi zero M2 running the reticulum mesh network stack.
+Meshed Banana is LoRa Router for the Reticulum Mesh protocol. It consists of a ESP32 LoRa device connected to a Banana Pi Zero M2 running the reticulum mesh network stack.
+
+_Why a Banana Pi Zero?_
+_Simply due to the sparsity of the Raspberry Pi Zero, the Banana Pi version was chosen as it has the same size and thus can be exchanged, giving you the option of a Meshed Raspberry. All build instructions given here can also be applied to a raspberry pi zero, only the Banana Pi Zero disk image will not work on a Raspberry Pi, a working image will be provided in the future. _
  
 ## What can it do?
 Other than mesh networking projects like e.g. meshtastic, the reticulum stack is not restricted to a LoRa network, but can also be used over other rf based networks like cb radio as well as internet protocols like TCP/IP or I2P. This enables users to bridge LoRa networks into the internet and thus giving the ability to connect separated rf based networks or extend connectivity via rf.
