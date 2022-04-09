@@ -30,7 +30,7 @@ This gives some possible use cases:
 - Connect a cb radio via an TNC to two Mashed Bananas and connect two isolated sites over large distances
 - ...
 
-# What does it include?
+## What does it include?
 Meshed Banana tries to make it as easy as possible to use reticulum, therefor it consists of:
 - stl files for a case<link>
 - instructions on how to connect everything<link>
