@@ -26,8 +26,8 @@ For more details, please check out the documentation on reticulum <link>
 The principle of Meshed Banana is to connect on one side to other LoRa nodes in range and on the other side to a local Wifi network. It then runs a reticulum mesh node which is accessible from Wifi and LoRa and forwards reticulum packages from one network to the other.
 This gives some possible use cases:
 - Run sensors in a LoRa network, and access the data via your WiFi network on e.g. a mobile phone that runs a reticulum enabled app
-- Put a Mashed Banana in your home and in your neighbors home and enjoy your fully private encrypted mesh network
-- Connect a cb radio via an TNC to two Mashed Bananas and connect two isolated sites over large distances
+- Put a Meshed Banana in your home and in your neighbors home and enjoy your fully private encrypted mesh network
+- Connect a cb radio via an TNC to two Meshed Bananas and connect two isolated sites over large distances
 - ...
 
 ## What does it include?
