@@ -13,7 +13,7 @@ Reticulum, despite its stability, is still in an early stage. Therefor a number 
 
 Works:
 - mesh network functionality over TCP/IP, I2P, KISS, LoRa
-- sms like direct 1on1 chat
+- sms like direct 1on1 chat using a terminal application or an Android phone
 - serving and accessing homepages written in a markdown like language
 
 Does not work (yet)
